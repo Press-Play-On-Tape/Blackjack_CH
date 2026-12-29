@@ -1,0 +1,16 @@
+{
+  "id": "blackjack",
+  "title": "BLACKJACK",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Turn $500 into $1000 against the house. Bet your chips, then hit, stand, double, split and insure your way to breaking the bank.",
+  "genre": "Card",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Choose a chip or a button"},
+    {"control": "UP / DOWN", "action": "Move in menus and the rules"},
+    {"control": "A", "action": "Bet the chip, press the button, go on"},
+    {"control": "B", "action": "Pause; back"},
+    {"control": "START", "action": "Skip the splash (hold 3 s: back to the game menu)"}
+  ]
+}
